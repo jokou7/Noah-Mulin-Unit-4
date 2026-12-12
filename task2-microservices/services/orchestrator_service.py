@@ -5,6 +5,7 @@ def run_tests():
     #Successful Example Input
     cart = []
     result = add_item(cart, "Laptop", 2)
+    #Successful output
     print("Successful operation:")
     print(result)
     print(cart)
@@ -13,6 +14,7 @@ def run_tests():
     #Invalid Example Input
     invalid_cart = []
     result = add_item(invalid_cart, "Laptop", 0)
+    #Invalid output
     print("Invalid operation:")
     print(result)
     print(invalid_cart)
