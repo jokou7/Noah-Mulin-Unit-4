@@ -42,10 +42,12 @@ class Inventory:
         self.observers.append(observer)
 
     def add_item(self, item, quantity):
+        #checks if quantity is a positive whole number
         if(quantity > 0 and isinstance(quantity, int)):
             self.stock[item] = self.stock.get(item, 0) + quantity
             self.notify_observers(item)
         else:
+            #If quantity isn't a positive whole number, raise a ValueError
             raise ValueError("Quantity must be a positive whole number.")
 
     def notify_observers(self, item):
